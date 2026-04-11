@@ -4,8 +4,37 @@ on:
   workflow_dispatch:
 
 jobs:
-  build:
-    name: Build
+  build-firefox:
+    name: Build Firefox extension
+    timeout-minutes: 15
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Setup Node.js environment
+        uses: actions/setup-node@v3
+        with:
+          node-version: 18
+          cache: 'yarn'
+
+      - name: Install dependencies
+        run: yarn
+
+      - name: Build Firefox
+        run: yarn build:firefox
+
+      - name: Upload Firefox extension artifacts
+        uses: actions/upload-artifact@v3
+        with:
+          name: Lo-Fi-Autofill-firefox
+          path: dist_firefox
+
+
+  build-chrome:
+    name: Build Chrome Extension
     timeout-minutes: 15
     runs-on: ubuntu-latest
     steps:
@@ -29,5 +58,5 @@ jobs:
       - name: Upload Chrome extension artifacts
         uses: actions/upload-artifact@v3
         with:
-          name: vite-web-extension-chrome
+          name: Lo-Fi-Autofill-chrome
           path: dist_chrome

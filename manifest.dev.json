@@ -1,17 +1,21 @@
 {
   "action": {
-    "default_icon": "public/dev-icon-32.png",
+    "default_icon": "public/logo.svg",
     "default_popup": "src/pages/popup/index.html"
   },
   "icons": {
-    "128": "public/dev-icon-128.png"
+    "16": "public/logo.svg",
+    "32": "public/logo.svg",
+    "48": "public/logo.svg",
+    "64": "public/logo.svg",
+    "96": "public/logo.svg",
+    "128": "public/logo.svg"
   },
   "web_accessible_resources": [
     {
       "resources": [
         "contentStyle.css",
-        "dev-icon-128.png",
-        "dev-icon-32.png"
+        "public/logo.svg"
       ],
       "matches": []
     }

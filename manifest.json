@@ -30,7 +30,7 @@
         "<all_urls>"
       ],
       "js": [
-        "src/pages/content/index.tsx"
+        "src/pages/content/inject_website.ts"
       ],
       "css": [
         "contentStyle.css"

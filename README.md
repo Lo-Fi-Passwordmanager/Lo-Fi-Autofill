@@ -177,3 +177,6 @@ To run the workflow do the following:
 
 # Contributing <a name="contributing"></a>
 Feel free to open PRs or raise issues!
+
+
+"webextension-polyfill": "^0.12.0"
